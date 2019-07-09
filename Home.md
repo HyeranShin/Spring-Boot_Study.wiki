@@ -10,3 +10,17 @@ BASE URL : https://localhost:8080/api
   * [회원 가입](회원가입)
   * [회원 정보 수정](회원정보수정)
   * [회원 탈퇴](회원탈퇴)
+
+HTTP 상태 코드
+
+|Code|Name|설명|
+|----|----|----|
+|200|Ok|요청을 성공적으로 처리했다.|
+|201|Created|새 자원을 저장했다.|
+|204|No Content|요청을 성공적으로 처리했지만 컨텐츠를 제공하지 않는다.|
+|400|Bad Request|서버가 요청을 이해하지 못하고 있다.|
+|401|UnAuthorized|인증이 필요하다.|
+|403|Forbidden|요청을 거부하고 있다. 권한이 없다.|
+|404|Not Found|자원, 페이지를 찾을 수 없다.|
+|500|Internal Sever Error|내부 서버 오류|
+|503|Service Unavailable|일시적으로 서비스를 사용할 수 없다.|
